@@ -1,5 +1,5 @@
 # AIFFEL Campus Online Code Peer Review Templete
-- 코더 : (코더 이름 작성)
+- 코더 : 윤우진
 - 리뷰어 : 주재윤
 
 
